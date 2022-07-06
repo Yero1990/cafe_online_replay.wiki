@@ -1,10 +1,3 @@
-# CaFe Online Replay
-This repository, `cafe_online_replay`, is a version of the official `hallc_replay` repository with additions specific to the CaFe experiment. This online version has replay scripts for data online monitoring of the data, as well as specialized shell scripts for analysis of special runs such as target_boiling, H(e,e'p) elastics, production, detector calibrations, etc. 
-
-Please refer to the following useful link:
-[https://hallcweb.jlab.org/wiki/index.php/CaFe\_Experiment](https://hallcweb.jlab.org/wiki/index.php/CaFe_Experiment)
-
-where you can find helpful information related to the experiment. 
 # Instructions for Shift Takers
  NOTE: In the instructions below, the pound sign, `# `, denotes comments, 
  and the `$` denotes the user terminal command-line input
@@ -12,16 +5,11 @@ where you can find helpful information related to the experiment.
 ### General Instructions:
 Go to the main `cafe_online_replay` directory on the cdaq cluster: <br>
 
-`step 1:` Assuming you are on a desktop [hcdesk] machine in the Counting House, open a terminal: 
-
 ```sh
-# login to cdaql[1,2 3, 5 or 6]
-$ ssh cdaql3 
+# Assuming you are on a desktop [hcdesk] machine in the Counting House, open a terminal and login to cdaql[1,2 3, 5 or 6]
+$ ssh cdaql1
 $ cd cafe-2022/cafe_online_replay 
 ```
-
-This is the top-level directory where the relevant scripts for online data replay and output directories are symbolically linked. 
-
 
 ### HMS/SHMS 50k Replay:
 To monitor the detector response in both spectrometers, a sample of 50,000 event
