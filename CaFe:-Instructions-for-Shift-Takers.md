@@ -52,11 +52,12 @@ The purpose of the **golden run** is that it be used as a benchmark to compare t
 After 	50k replay event finishes, an onlineGUI will appear with the monitorin plots, and once the user cycles through all the histograms (and click Exit GUI in red square) the data will be ouputted to the following directories:
 
 * `ROOTfiles/(s)hms50k/` : raw (not analyzed) ROOTfiles with the leaf-branch information
-* `REPORT_OUTPUT/(s)hms50k/` : general run information, i.e., kinematics, scaler counts/rates, efficiencies, live time, etc. (rough estimates)
-* `HISTOGRAMS/(s)hms50k/PDF/`
+* `REPORT_OUTPUT/(s)hms50k/` : general run information, i.e., kinematics, scaler counts/rates, efficiencies, live time, etc. 
+* `HISTOGRAMS/(s)hms50k/PDF/` : same plots from the onlineGUI, but saved in .pdf format
 
 ### CaFe Sample/Production Replay:
-If the 50k replay monitoring plots are OK, the user can proceed to executing a sample physics analysis of the data as follows:
+If 50k replay monitoring is OK, (run will most likely still be on-going) a full data analysis of the sample can be done 
+to get realistic estimates of the good physics event rates and other useful information.
 
 ```sh
 # execute cafe sample replay script
