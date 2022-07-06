@@ -51,8 +51,8 @@ The purpose of the **golden run** is that it be used as a benchmark to compare t
 
 After 	50k replay event finishes, an onlineGUI will appear with the monitorin plots, and once the user cycles through all the histograms (and click Exit GUI in red square) the data will be ouputted to the following directories:
 
-* `ROOTfiles/(s)hms50k/`
-* `REPORT_OUTPUT/(s)hms50k/`
+* `ROOTfiles/(s)hms50k/` : raw (not analyzed) ROOTfiles with the leaf-branch information
+* `REPORT_OUTPUT/(s)hms50k/` : general run information, i.e., kinematics, scaler counts/rates, efficiencies, live time, etc. (rough estimates)
 * `HISTOGRAMS/(s)hms50k/PDF/`
 
 ### CaFe Sample/Production Replay:
