@@ -13,9 +13,8 @@ $ cd cafe-2022/cafe_online_replay
 
 ### HMS/SHMS 50k Replay:
 To monitor the detector response in both spectrometers, a sample of 50,000 event
-replay is done on the HMS and SHMS separately. This monitoring is done on the on-going live run and its purpose is to access the quality of the detectors and quickly determine whethere there are any issues that might need to be resolved. 
-The 50k replay can be done simultaneosly, provided the user has multiple tabs
-opend on the terminal.
+replay is done on the HMS and SHMS separately. This monitoring is done on the most recent on-going run and its purpose is to access the quality of the detectors and quickly determine whether there are any issues that might need to be resolved. 
+The 50k replay can be done simultaneously, provided the user has multiple tabs opened on the terminal.
 
 ```sh
 # execute 50k HMS replay script
@@ -25,7 +24,7 @@ $ ./run_coin_hms.sh
 $ ./run_coin_shms.sh
 ```
 
-The script will automatically replay the most recent on-going run for up to 50,0000 events. However, if the user wants to replay a different run with a particular number of events:
+The script will automatically replay the most recent on-going run for up to 50,000 events. However, if the user wants to replay a different run with a particular number of events:
 
 ```sh
 # execute 50k HMS replay script for specific run
