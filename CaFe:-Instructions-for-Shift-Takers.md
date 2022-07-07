@@ -57,17 +57,17 @@ After 	50k replay event finishes, an onlineGUI will appear with the monitorin pl
 
 ### CaFe Sample Replay:
 If 50k replay monitoring is OK, (run will most likely still be on-going) analysis of a small sample can be done 
-to get realistic estimates of the good physics event rates and other useful information. 
-
+to get realistic estimates of the beam-on-target physics event rates, and extrapolate how long the data-taking should take.
 
 ```sh
 # execute cafe sample replay script
-./run_cafe_sample.sh <run_number> <kin_type> <event_number>
+./run_cafe_sample.sh <run_number> <kin_type> <optional_event_number>
 ```  
 The required arguments are the `<run_number>` and `<kin_type>`. If no event number is specified, it will default to 100k events. 
 
-### CaFe Production Replay:
-
+### CaFe Full Production Replay:
+The full production replay is similar to the sample replay, but now all events are replayed and many more variables will be
+written to the output ROOTTree, making the process slower. Most importantly, the full replay REPORT information will be written to a .csv file automatically, where the user will be prompted to write a comment (or not) regarding any incident or observation regarding the run.
 ```sh
 # execute cafe full replay script
 ./run_cafe_prod.sh <run_number> <kin_type> 
@@ -83,3 +83,6 @@ The `<kin_type>` specifies the type of study to be done and can be one of the fo
 * `<SRC>`         : reserved for A(e,e'p) single proton knock-out in a short-range correlated pair (Pm ~ 300 - 700 MeV/c)
 
 Each of these `<kin_type>` arguments triggers very specific analysis/cuts to be done which can be modified via external input parameter files (changed are reserved for experts)
+
+#### Special Note on Sample/Full replays:
+The CaFe sample/production replays consist of
