@@ -56,7 +56,7 @@ After 	50k replay event finishes, an onlineGUI will appear with the monitorin pl
 * `HISTOGRAMS/(s)hms50k/PDF/` : same plots from the onlineGUI, but saved in .pdf format
 
 ### CaFe Sample/Production Replay:
-If 50k replay monitoring is OK, (run will most likely still be on-going) a full data analysis of the sample can be done 
+If 50k replay monitoring is OK, (run will most likely still be on-going) analysis of a small sample can be done 
 to get realistic estimates of the good physics event rates and other useful information.
 
 ```sh
@@ -65,12 +65,12 @@ to get realistic estimates of the good physics event rates and other useful info
 ```  
 The required arguments are the `<run_number>` and `<kin_type>`. If no event number is specified, it will default to 100k events. The `<kin_type>` specifies the type of study to be done and can be one of the following: <br>
 
-* `<bcm_calib>`
-* `<lumi>`
-* `<optics>`
-* `<heep_singles>`
-* `<heep_coin>` 
-* `<MF>`
+* `<bcm_calib>` : reserved for BCM calibration run (only scaler data will be replayed)
+* `<lumi>`      : reserved for target boiling (luminosity scan) runs on LH2 and LD2 targets
+* `<optics>`    : reserved for SHMS optics study runs (with sieve slit inserted), expect rates to be smaller than usual
+* `<heep_singles>` : reserved for H(e,e') elastic singles (using ONLY SHMS singles trigger)
+* `<heep_coin>`    : reserved for H(e,e'p) elastic coincidence runs
+* `<MF>`.          : re
 * `<SRC>`
 
 Each of these `<kin_type>` arguments triggers very specific analysis to be done (hidden from the user)
