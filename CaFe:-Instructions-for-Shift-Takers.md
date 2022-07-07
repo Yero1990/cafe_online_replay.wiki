@@ -69,8 +69,8 @@ The required arguments are the `<run_number>` and `<kin_type>`. If no event numb
 * `<lumi>`      : reserved for target boiling (luminosity scan) runs on LH2 and LD2 targets
 * `<optics>`    : reserved for SHMS optics study runs (with sieve slit inserted), expect rates to be smaller than usual
 * `<heep_singles>` : reserved for H(e,e') elastic singles (using ONLY SHMS singles trigger)
-* `<heep_coin>`    : reserved for H(e,e'p) elastic coincidence runs
-* `<MF>`.          : re
-* `<SRC>`
+* `<heep_coin>`    : reserved for H(e,e'p) elastic coincidence runs (using SHMS+HMS coincidence trigger)
+* `<MF>`          : reserved for A(e,e'p) single proton knock-out in mean-field (MF) kinematics (Pm < 250 MeV/c) 
+* `<SRC>`         : reserved for A(e,e'p) single proton knock-out in a short-range correlated pair (Pm ~ 300 - 700 MeV/c)
 
-Each of these `<kin_type>` arguments triggers very specific analysis to be done (hidden from the user)
+Each of these `<kin_type>` arguments triggers very specific analysis/cuts to be done which can be modified via external input parameter files (changed are reserved for experts)
