@@ -88,7 +88,12 @@ Each of these `<kin_type>` arguments triggers very specific analysis/cuts to be 
 The CaFe sample/production replays consist of multiple steps outlined as follows:
 * `step1` raw data (.dat) file analyzed via Hall C (hcana) analyzer to generate .root file
   * during this stage, external calibration parameter / map files defined in the standard.database are read in by analyzer
-  * raw output .root and .report files will be placed under: <br>
+  * raw output .root and .report files are placed under: <br>
     `ROOTfiles/sample/` or `ROOTfiles/prod/`  <br>
     `REPORT_OUTPUT/sample/` or `REPORT_OUTPUT/prod/` <br>
-* `step2` The CaFe analysis code, `baseAnalyzer.cpp(.h)` reads the `ROOTfile` and does a full detailed analysis with proper `<kin_type>`-dependent event-selection cuts
+* `step2` The CaFe analysis code, `baseAnalyzer.cpp(.h)` reads the `ROOTfile` and `REPORT_OUTPUT` and does the following: 
+  * a full detailed analysis with proper `<kin_type>`-dependent event-selection cuts
+  * the analyzed .root (histogram object) and .report (really a .txt file) files are placed under: <br>
+    `CAFE_OUTPUT/ROOT/` <br>
+    `CAFE_OUTPUT/REPORT/` <br>
+    `CAFE_OUTPUT/PDF/` <br>
