@@ -87,4 +87,4 @@ Each of these `<kin_type>` arguments triggers very specific analysis/cuts to be 
 #### Technical Note on CaFe Sample/Production Replays:
 The CaFe sample/production replays consist of multiple steps outlined as follows:
 * raw data (.dat) file analyzed via Hall C (hcana) analyzer to generate .root file
-** d
+**  d
