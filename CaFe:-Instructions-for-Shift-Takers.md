@@ -57,11 +57,15 @@ After 	50k replay event finishes, an onlineGUI will appear with the monitorin pl
 
 ### CaFe Sample/Production Replay:
 If 50k replay monitoring is OK, (run will most likely still be on-going) analysis of a small sample can be done 
-to get realistic estimates of the good physics event rates and other useful information.
+to get realistic estimates of the good physics event rates and other useful information. 
+
 
 ```sh
 # execute cafe sample replay script
 ./run_cafe_sample.sh <run_number> <kin_type> <event_number>
+
+# execute cafe full replay script
+./run_cafe_prod.sh <run_number> <kin_type> 
 ```  
 The required arguments are the `<run_number>` and `<kin_type>`. If no event number is specified, it will default to 100k events. The `<kin_type>` specifies the type of study to be done and can be one of the following: <br>
 
