@@ -84,5 +84,7 @@ The `<kin_type>` specifies the type of study to be done and can be one of the fo
 
 Each of these `<kin_type>` arguments triggers very specific analysis/cuts to be done which can be modified via external input parameter files (changed are reserved for experts)
 
-#### Special Note on Sample/Full replays:
-The CaFe sample/production replays consist of
+#### Technical Note on CaFe Sample/Production Replays:
+The CaFe sample/production replays consist of multiple steps outlined as follows:
+* raw data (.dat) file analyzed via Hall C (hcana) analyzer to generate .root file
+** d
