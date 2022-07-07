@@ -93,6 +93,8 @@ The CaFe sample/production replays consist of multiple steps outlined as follows
     `REPORT_OUTPUT/sample/` or `REPORT_OUTPUT/prod/` <br>
 * `step2` The CaFe analysis code, `baseAnalyzer.cpp(.h)` reads the `ROOTfile` and `REPORT_OUTPUT` and does the following: 
   * a full detailed analysis with proper `<kin_type>`-dependent event-selection cuts
+  * after full analysis replay, a report file will automatically be opened for evaluation by the shift crew
+  * after shift crew closes report file, a .pdf file containing analysis plots will be opened for evaluation
   * the analyzed .root (histogram object) and .report (really a .txt file) files are placed under: <br>
     `CAFE_OUTPUT/ROOT/` <br>
     `CAFE_OUTPUT/REPORT/` <br>
