@@ -86,7 +86,9 @@ Each of these `<kin_type>` arguments triggers very specific analysis/cuts to be 
 
 #### Technical Note on CaFe Sample/Production Replays:
 The CaFe sample/production replays consist of multiple steps outlined as follows:
-* raw data (.dat) file analyzed via Hall C (hcana) analyzer to generate .root file
+* `step1` raw data (.dat) file analyzed via Hall C (hcana) analyzer to generate .root file
   * during this stage, external calibration parameter / map files defined in the standard.database are read in by analyzer
-  * output .root and .report files will be placed under: <br>
-    `ROOTfiles/prod(sample)/`
+  * raw output .root and .report files will be placed under: <br>
+    `ROOTfiles/sample/` or `ROOTfiles/prod`  <br>
+    `REPORT_OUTPUT/sample` or `REPORT_OUTPUT/prod` <br>
+* 
