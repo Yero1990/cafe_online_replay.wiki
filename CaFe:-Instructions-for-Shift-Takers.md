@@ -91,6 +91,7 @@ The CaFe sample/production replays consist of multiple steps outlined as follows
   * raw output .root and .report files are placed under: <br>
     `ROOTfiles/sample/` or `ROOTfiles/prod/`  <br>
     `REPORT_OUTPUT/sample/` or `REPORT_OUTPUT/prod/` <br>
+<br>
 * `step2` The CaFe analysis code, `baseAnalyzer.cpp(.h)` reads the `ROOTfile` and `REPORT_OUTPUT` and does the following: 
   * a full detailed analysis with proper `<kin_type>`-dependent event-selection cuts
   * after full analysis replay, a report file will automatically be opened for evaluation by the shift crew
@@ -99,8 +100,11 @@ The CaFe sample/production replays consist of multiple steps outlined as follows
     `CAFE_OUTPUT/ROOT/` <br>
     `CAFE_OUTPUT/REPORT/` <br>
     `CAFE_OUTPUT/PDF/` <br>
+<br>
 * `step3`(ONLY Production Replay) After a full analysis is completed and output written to the relevant directories, the 
 information from `CAFE_OUTPUT/REPORT/` will be written to a .csv file, and the user will be prompted on-terminal to write a brief comment 
 or (skip comment) relevant to the run in question, the the run information/user comment will be stored in a .csv file under: <br>
+
 `UTILS_CAFE/runlist` <br>
+<br>
 which the user may open to keep track of the runs being stored (but please do \textbf{NOT} modify unless indicated otherwise)
