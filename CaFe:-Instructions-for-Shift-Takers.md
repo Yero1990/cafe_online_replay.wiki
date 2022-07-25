@@ -105,4 +105,4 @@ The CaFe sample/production replays consist of multiple steps outlined as follows
 information from `CAFE_OUTPUT/REPORT/` will be written to a .csv file, and the user will be prompted on-terminal to write a brief comment 
 or (skip comment) relevant to the run in question, the the run information/user comment will be stored in a .csv file under: 
 `UTILS_CAFE/runlist`, 
-which the user may open to keep track of the runs being stored (but please do \textbf{NOT} modify unless indicated otherwise)
+which the user may open to keep track of the runs being stored (but please **DO NOT** modify unless indicated otherwise)
