@@ -11,6 +11,8 @@ $ ssh cdaql1
 $ cd cafe-2022/cafe_online_replay 
 ```
 
+### Updating the standard.kinematics:
+
 ### HMS/SHMS 50k Replay:
 To monitor the detector response in both spectrometers, a sample of 50,000 event
 replay is done on the HMS and SHMS separately. This monitoring is done on the most recent on-going run and its purpose is to access the quality of the detectors and quickly determine whether there are any issues that might need to be resolved. 
