@@ -11,7 +11,7 @@ $ ssh cdaql1
 $ cd cafe-2022/cafe_online_replay 
 ```
 
-### HowTO: Update standard.kinematics:
+### How-TO: Update standard.kinematics (**IMPORTANT!**):
 For every kinematic change during the experiment (i.e., beam energy, target, spectrometer angle/momentum), it is 
 crucial that the `DBASE/COIN/STD/standard.kinematics` file be updated accordingly. The file has the following
 structure:
