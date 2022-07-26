@@ -13,8 +13,8 @@ $ cd cafe-2022/cafe_online_replay
 
 ### How-TO: Update standard.kinematics (**IMPORTANT!**):
 For every kinematic change during the experiment (i.e., beam energy, target, spectrometer angle/momentum), it is 
-crucial that the `DBASE/COIN/STD/standard.kinematics` file be updated accordingly. The file has the following
-structure:
+crucial that the `DBASE/COIN/STD/standard.kinematics` file be updated accordingly before doing data analysis replay. 
+The file has the following structure (as an example):
 
 ```sh
 # Standard Kinematics File for CaFe Fall-2022
