@@ -11,7 +11,59 @@ $ ssh cdaql1
 $ cd cafe-2022/cafe_online_replay 
 ```
 
-### Updating the standard.kinematics:
+### HowTO: Update standard.kinematics:
+For every kinematic change during the experiment (i.e., beam energy, target, spectrometer angle/momentum), it is 
+crucial that the `DBASE/COIN/STD/standard.kinematics` file be updated accordingly. The file has the following
+structure:
+
+```sh
+# Standard Kinematics File for CaFe Fall-2022
+#
+# Loop 1: 10 cm Liquid Deuterium (LD2)
+# Loop 2: 10 cm Liquid Hydrogen (LH2)
+#
+# Need to set htheta_lab to a NEGATIVE value
+# Need to set ptheta_lab to a POSITIVE value
+#
+# CaFe TARGET MASS (amu) 
+# 1H   gtargmass_amu = 1.00794
+# 2H   gtargmass_amu = 2.014101
+# Be9  gtargmass_amu = 9.012182 
+# B10  gtargmass_amu = 10.0129370
+# B11  gtargmass_amu = 11.009306
+# 12C  gtargmass_amu = 12.0107
+# Ca40 gtargmass_amu = 39.962590863
+# Ca48 gtargmass_amu = 47.95252276
+# Ti48 gtargmass_amu = 47.9479463
+# Fe54 gtargmass_amu = 53.9396147
+#
+# for dummy runs, we want to analyze as if it were LH2 (or LD2), so keep the mass as is (either for 1H or 2H)
+# 27Al gtargmass_amu = 26.98153  (Dummy target should be analyzed as 1H, since it is the background underneath)
+
+# Carbon Hole Run
+3242
+gpbeam = 10.600
+gtargmass_amu = 12.0107
+htheta_lab = -37.2900
+ptheta_lab = 12.200
+hpcentral = 2.93814
+ppcentral = 8.5342488
+ppartmass = 0.0005109
+hpartmass = 0.93827231
+
+# H(e,e'p) Elastic Check
+3243 - 3248
+gpbeam = 10.600
+gtargmass_amu = 1.00794
+htheta_lab = -37.2900
+ptheta_lab = 12.200
+hpcentral = 2.93814
+ppcentral = 8.5342488
+ppartmass = 0.0005109
+hpartmass = 0.93827231
+
+# and so on . . .
+```
 
 ### HMS/SHMS 50k Replay:
 To monitor the detector response in both spectrometers, a sample of 50,000 event
