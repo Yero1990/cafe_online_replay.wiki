@@ -118,4 +118,4 @@ If the `<kin_type>` :optics is used during cafe analysis replay, i.e.,
 The specialized script: `UTILS_CAFE/online_scripts/plotOptics.C` will be called during the analysis 
 and an output optics file will be generated to: <br>
 
-`CAFE_OUTPUT/ROOT/cafe_optics_%s_%i_%i_sieve0.root`
+`CAFE_OUTPUT/ROOT/cafe_optics_prod(sample)_<run\_number>_<evt\_number>_sieve0.root`
