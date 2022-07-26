@@ -82,7 +82,7 @@ The `<kin_type>` specifies the type of study to be done and can be one of the fo
 * `<MF>`          : reserved for A(e,e'p) single proton knock-out in mean-field (MF) kinematics (Pm < 250 MeV/c) 
 * `<SRC>`         : reserved for A(e,e'p) single proton knock-out in a short-range correlated pair (Pm ~ 300 - 700 MeV/c)
 
-Each of these `<kin_type>` arguments triggers very specific analysis/cuts to be done which can be modified via external input parameter files (changed are reserved for experts)
+Each of these `<kin_type>` arguments triggers very specific analysis/cuts to be done which can be modified via external input parameter files: `UTILS_CAFE/inp/set_basic_cuts.inp` (changes are reserved for experts)
 
 #### Technical Note on CaFe Sample/Production Replays:
 The CaFe sample/production replays consist of multiple steps outlined as follows:
