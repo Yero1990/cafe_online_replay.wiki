@@ -65,6 +65,11 @@ hpartmass = 0.93827231
 # and so on . . .
 ```
 
+For each kinematic change, the user must set the run range to be from the initial run to some large number, (i.e., 999999)
+if the last run in the range has not yet been determined. Once the last run of the specified kinematic setting is set, 
+copy/paste the entire block specifying the kinematics and change the run range, as well as update with the new kinematic setting.
+It is also encouraged to put comments at the beginning of each block to indicate what type of study is being undertaken.
+
 ### HMS/SHMS 50k Replay:
 To monitor the detector response in both spectrometers, a sample of 50,000 event
 replay is done on the HMS and SHMS separately. This monitoring is done on the most recent on-going run and its purpose is to access the quality of the detectors and quickly determine whether there are any issues that might need to be resolved. 
