@@ -108,12 +108,14 @@ information from `CAFE_OUTPUT/REPORT/` will be written to a .csv file, and the u
 which the user may open to keep track of the runs being stored (but please **DO NOT** modify unless indicated otherwise)
 
 #### Special Note on CaFe Sample/Production Replays for Optics:
-If the `<kin\_type>:optics` is used during cafe analysis replay, i.e.,
+If the `<kin_type>` :optics is used during cafe analysis replay, i.e.,
 ```sh
-# execute cafe full replay script for optics
+# execute cafe analysis script for optics
 ./run_cafe_sample.sh <run_number> optics
 # ------- or ------
 ./run_cafe_prod.sh <run_number> optics
 ```
+The specialized script: `UTILS_CAFE/online_scripts/plotOptics.C` will be called during the analysis 
+and an output optics file will be generated to: <br>
 
-UTILS_CAFE/online_scripts/plotOptics.C
+`CAFE_OUTPUT/ROOT/cafe_optics_%s_%i_%i_sieve0.root`
