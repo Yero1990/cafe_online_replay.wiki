@@ -112,7 +112,7 @@ If the `<kin\_type>:optics` is used during cafe analysis replay, i.e.,
 ```sh
 # execute cafe full replay script for optics
 ./run_cafe_sample.sh <run_number> optics
-or
+# ------- or ------
 ./run_cafe_prod.sh <run_number> optics
 ```
 
