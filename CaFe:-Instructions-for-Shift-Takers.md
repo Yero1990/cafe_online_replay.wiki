@@ -121,7 +121,7 @@ and an output optics file will be generated under: <br>
 `CAFE_OUTPUT/ROOT/cafe_optics_prod(sample)_<run_number>_<evt_number>_sieve0.root` <br>
 
 The ROOTfile will contain histogram objects relevant to the optics, in particular, the 
-XY sieve pattern which can be cut (sliced) to select a near-the-edge sieve hole and estimate
+XY sieve pattern which can be cut (sliced) to select a near-the-edge sieve hole (use best judgement) and estimate
 the number of counts/hole/foil (this should be done by Hall C optics experts Holly Szumila-Vance, Mark Jones or
 Hall A optics expert, Dien Nguyen)
 
