@@ -116,6 +116,13 @@ If the `<kin_type>` :optics is used during cafe analysis replay, i.e.,
 ./run_cafe_prod.sh <run_number> optics
 ```
 The specialized script: `UTILS_CAFE/online_scripts/plotOptics.C` will be called during the analysis 
-and an output optics file will be generated to: <br>
+and an output optics file will be generated under: <br>
 
-`CAFE_OUTPUT/ROOT/cafe_optics_prod(sample)_<run_number>_<evt_number>_sieve0.root`
+`CAFE_OUTPUT/ROOT/cafe_optics_prod(sample)_<run_number>_<evt_number>_sieve0.root` <br>
+
+The ROOTfile will contain histogram objects relevant to the optics, in particular, the 
+XY sieve pattern which can be cut (sliced) to select a near-the-edge sieve hole and estimate
+the number of counts/hole/foil (this should be done by Hall C optics experts Holly Szumila-Vance, Mark Jones or
+Hall A optics expert, Dien Nguyen)
+
+
