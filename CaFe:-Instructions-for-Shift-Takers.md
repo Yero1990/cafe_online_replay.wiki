@@ -52,7 +52,7 @@ ppartmass = 0.0005109
 hpartmass = 0.93827231
 
 # H(e,e'p) Elastic Check
-3243 - 3248
+3243 - 999999
 gpbeam = 10.600
 gtargmass_amu = 1.00794
 htheta_lab = -37.2900
