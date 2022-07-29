@@ -191,4 +191,5 @@ To turn OFF PMTs from the SHMS Hodoscopes, please follow the images below:
 ![shms_hv_gui_step1](https://user-images.githubusercontent.com/16841706/181837046-c341aebf-1144-4786-b6fa-c7319c1f38aa.jpg)
 ![shms_hv_gui_step2](https://user-images.githubusercontent.com/16841706/181837365-0586b394-2561-4dc3-9a08-b8dd94cd2e84.jpg)
 
+![shms_hv_gui_step3](https://user-images.githubusercontent.com/16841706/181837601-96912379-2b36-4257-96cd-444e654833d9.jpg)
 
