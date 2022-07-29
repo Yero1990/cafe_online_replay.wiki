@@ -185,6 +185,10 @@ the number of counts/hole/foil (this should be done by Hall C optics experts Hol
 Hall A optics expert, Dien Nguyen)
 
 #### Special Note on CaFe SHMS Hodoscope HV Study:
-To turn OFF PMTs from the SHMS Hodoscopes:
+To turn OFF PMTs from the SHMS Hodoscopes, please follow the images below:
+(The HV GUI is visible in one of the Counting House Computers, or you can ask RC)
+
 ![shms_hv_gui_step1](https://user-images.githubusercontent.com/16841706/181837046-c341aebf-1144-4786-b6fa-c7319c1f38aa.jpg)
+![shms_hv_gui_step2](https://user-images.githubusercontent.com/16841706/181837365-0586b394-2561-4dc3-9a08-b8dd94cd2e84.jpg)
+
 
