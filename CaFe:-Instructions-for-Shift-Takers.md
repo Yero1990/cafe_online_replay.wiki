@@ -184,4 +184,6 @@ XY sieve pattern which can be cut (sliced) to select a near-the-edge sieve hole 
 the number of counts/hole/foil (this should be done by Hall C optics experts Holly Szumila-Vance, Mark Jones or
 Hall A optics expert, Dien Nguyen)
 
-
+#### Special Note on CaFe SHMS Hodoscope HV Study:
+To turn OFF PMTs from the SHMS Hodoscopes:
+![](https://hallcweb.jlab.org/wiki/images/f/fb/Shms_hv_gui_step1.jpg)
