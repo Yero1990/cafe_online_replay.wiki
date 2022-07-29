@@ -187,4 +187,4 @@ Hall A optics expert, Dien Nguyen)
 #### Special Note on CaFe SHMS Hodoscope HV Study:
 To turn OFF PMTs from the SHMS Hodoscopes:
 
-![step1](https://hallcweb.jlab.org/wiki/images/f/fb/Shms_hv_gui_step1.jpg)
+https://hallcweb.jlab.org/wiki/images/f/fb/Shms_hv_gui_step1.jpg
