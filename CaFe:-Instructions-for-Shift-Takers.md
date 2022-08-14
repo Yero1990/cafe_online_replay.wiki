@@ -17,6 +17,7 @@ $ cd cafe-2022/cafe_online_replay
 ```
 
 ### How-TO: Access cdaq machines remotely:
+If you want to access cdaq machines remotely to monitor online live data-taking, please follow the instructions below.
 Before trying to access computers beyond the hall gateway, please make sure you have a 6-digit pin + MobilePASSS
 (if not sure, please contact JLab IT to verify) 
 
