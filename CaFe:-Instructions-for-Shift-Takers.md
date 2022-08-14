@@ -8,6 +8,11 @@ Go to the main `cafe_online_replay` directory on the cdaq cluster: <br>
 ```sh
 # Assuming you are on a desktop [hcdesk] machine in the Counting House, open a terminal and login to cdaql[1,2 3, 5 or 6]
 $ ssh cdaql1
+
+#source a working version of ROOT cern (unfortunately this is done each time a new session is started)
+$ source /apps/root/6.22.08/setroot_CUE.csh
+
+#change to the official cafe directory
 $ cd cafe-2022/cafe_online_replay 
 ```
 
