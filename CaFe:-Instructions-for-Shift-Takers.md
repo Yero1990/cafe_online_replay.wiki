@@ -16,6 +16,23 @@ $ source /apps/root/6.22.08/setroot_CUE.csh
 $ cd cafe-2022/cafe_online_replay 
 ```
 
+### How-TO: Access cdaq machines remotely:
+Before trying to access computers beyond the hall gateway, please make sure you have a 6-digit pin + MobilePASSS
+(if not sure, please contact JLab IT to verify) 
+
+```sh
+# to access machine remotely
+$ ssh -Y user@hallgw.jlab.org
+
+# you will be prompted to enter your password (1st Authentication)
+$ (user@hallgw.jlab.org) Password: personal 6-digit + MobilePASS pseudorandomly-generated 6-digit pin
+
+# you will be prompted to enter Hall C cdaq machines password (2nd Authentication) --contact me for this password
+$ [user@hallgw4]~%  ssh -Y cdaq@cdaql1
+$ cdaq@cdaql1's password: 
+
+```
+
 ### How-TO: Update standard.kinematics (**IMPORTANT!**):
 For every kinematic change during the experiment (i.e., beam energy, target, spectrometer angle/momentum), it is 
 crucial that the `DBASE/COIN/STD/standard.kinematics` file be updated accordingly before doing data analysis replay. 
