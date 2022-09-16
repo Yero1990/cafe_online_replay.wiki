@@ -4,7 +4,8 @@
 
 ### Life Cycle of a CaFe Run
 For a tale of the Life Cycle of a CaFe run, please refer to (strongly encouraged for new students/shift takers):
-[CAFE_Run_LifeCycle_pdf.pdf](https://github.com/Yero1990/cafe_online_replay/files/9580793/CAFE_Run_LifeCycle_pdf.pdf)
+[CAFE_Run_LifeCycle_pdf.pdf](https://github.com/Yero1990/cafe_online_replay/files/9580959/CAFE_Run_LifeCycle_pdf.pdf)
+
 
 ### General Instructions:
 Go to the main `cafe_online_replay` directory on the cdaq cluster: <br>
